@@ -1,0 +1,12 @@
+node_modules/
+.next/
+coverage/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+npm-debug.log*
+/video_assets/
+/video_edumind-ai-youtube-demo_analysis_*.md
