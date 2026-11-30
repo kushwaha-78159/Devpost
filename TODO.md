@@ -13,6 +13,7 @@
 - Keep provider API keys server-side; the provider integration is optional and the app must retain functional fallback behavior without user-supplied credentials.
 - Make the application usable on desktop and mobile and keep `public/manus-routes.json` synchronized with the implemented page routes.
 - Do not misrepresent demo access as production authentication, local browser data as shared database persistence, simulated fallbacks as a live AI provider, or demo administration as a production permissions system.
+- Provide a production container Dockerfile that installs dependencies from the committed lockfile, builds the Next.js server, and starts it on the supplied `PORT`; expose a health path that returns unauthenticated success.
 
 ## Detailed Codespaces-ready README
 

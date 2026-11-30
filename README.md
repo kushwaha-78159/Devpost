@@ -113,7 +113,8 @@ Restart `npm run dev` after changing environment variables. Keys are read only b
 
 ```text
 app/
-  api/ai/route.ts            Optional server-side tutor API and fallback
+  app/api/ai/route.ts          Optional server-side tutor API and fallback
+  app/api/health/route.ts      Unauthenticated container readiness check
   dashboard/                 Student overview and learning feature routes
   admin/page.tsx             Demo-only operations view
   globals.css                Responsive dark violet/cyan design system
@@ -129,7 +130,12 @@ lib/
 public/manus-routes.json      Managed Preview route manifest
 .devcontainer/devcontainer.json  Node 22 Codespaces setup and port forwarding
 .env.example                  Optional server-only AI settings
+Dockerfile                    Production Next.js container build and start
 ```
+
+## Production container contract
+
+The repository includes a multi-stage `Dockerfile` for a production Next.js server image. It installs the exact npm version recorded by the project, installs from `package-lock.json`, builds the app, and runs the production server on the port supplied by `PORT` (default `3000`). The unauthenticated `GET /api/health` route returns `{"status":"ok"}` for container readiness checks. The optional tutor keys remain runtime-only; do not copy development credentials into production. The demo's browser-local student data is not a shared or durable production database.
 
 ## Troubleshooting
 
