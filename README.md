@@ -163,3 +163,5 @@ Suggested YouTube title: **EduMind AI — Your Next Step in Learning**
 Suggested description: **Meet EduMind AI, your personal adaptive learning companion. See how quiz answers can surface a topic to practice next. Learn Smarter. Improve Faster. Unlock Your Potential.**
 
 The clip contains no fabricated improvement statistics. Review and add any channel-specific thumbnail, attribution, music/licensing notes, or captions you require before publishing.
+live demo site visit
+https://edumind-wy4vydxu.manus.space
